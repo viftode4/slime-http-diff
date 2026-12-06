@@ -1,0 +1,16 @@
+1665 ('OK', 'ERR') [19, 24, 28, 40, 56, 58]
+    b'PUT /a?b=c HTTP/1.0\r\nHost: x\r\nTransfer-Encoding : chunked\r\n\r\n5\r\n\x00\x00\x00\x00\x000\r\n\r\n'
+1027 ('ERR', 'INCOMPLETE') [3, 68, 90, 175, 189, 208]
+    b'PUT * HTTP/1.1\rHost: x\r\r\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+978 ('ERR', 'OK') [31, 64, 107, 119, 123, 177]
+    b'GET /%zz HTTP/1.1\r\nHost: x\r\n\r\n1\r\n\x00\r\n0\r\n\r\n'
+323 ('BODYERR', 'ERR') [32, 157, 180, 291, 441, 569]
+    b'POST * HTTP/1.1\r\nTransfer-Encoding:\tchunked\r\n\r\n'
+214 ('BODYERR', 'INCOMPLETE') [43, 192, 432, 434, 497, 698]
+    b'POST // HTTP/1.1\r\nHost: x\r\nContent-Length:\t12\r\n\r\n\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+16 ('OK', 'INCOMPLETE') [3158, 11617, 12115, 12205, 14005, 16042]
+    b'POST / HTTP/1.0\r\nHost: x\r\nTransfer-Encoding:\tchunked\r\n\r\n\x00\x00\x00'
+8 ('both-ok', '', 'rest', '', '') [106, 7481, 9884, 10136, 13269, 25235]
+    b'POST / HTTP/1.0\nHost: x\nTransfer-Encoding: chunked \n\n0\r\n\r\nGET /smug HTTP/1.1\r\nHost: x\r\n\r\nGET /next HTTP/1.1\r\nHost: x\r\n\r\n'
+6 ('both-ok', 'bodylen', 'rest', '', '') [10557, 13035, 21003, 22367, 28508, 29210]
+    b'GET /a?b=c HTTP/1.0\r\nHost: x\r\nTransfer-Encoding: chunked\r\n\r\nb\r\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\r\n0\r\n\r\nGET /next HTTP/1.1\r\nHost: x\r\n\r\n'
